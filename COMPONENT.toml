@@ -1,0 +1,12 @@
+[component]
+name = "sigmaos-uuidparse"
+description = "uuidparse(1)-compatible UUID field decoder with table/JSON/raw output"
+version = "0.1.0"
+license = "GPL-3.0-or-later"
+
+[contract]
+provides = ["sigmaos-uuidparse", "uuidparse", "uuid-info"]
+depends_on = []
+
+[maturity]
+level = "stable"
