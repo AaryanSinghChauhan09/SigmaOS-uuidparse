@@ -1,4 +1,4 @@
-# AGENTS.md — uuidparse
+# AGENTS.md — SigmaOS-uuidparse
 
 ## Build & Test
 
