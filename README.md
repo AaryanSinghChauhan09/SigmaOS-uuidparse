@@ -1,4 +1,4 @@
-# SigmaOS-SigmaOS-uuidparse
+# SigmaOS-uuidparse
 
 `uuidparse(1)`-compatible UUID decoder for SigmaOS.
 

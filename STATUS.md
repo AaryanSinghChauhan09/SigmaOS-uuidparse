@@ -1,4 +1,4 @@
-# STATUS — SigmaOS-SigmaOS-uuidparse
+# STATUS — SigmaOS-uuidparse
 
 - **State:** implemented, oracle-verified, published.
 - **Fidelity:** byte-identical vs util-linux 2.41.3 `uuidparse(1)`
