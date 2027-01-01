@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: SigmaOS component: uuidparse — interpret UUID encoded information (util-linux port)
- SigmaOS component: uuidparse — interpret UUID encoded information (util-linux port)
+ SigmaOS component: SigmaOS component: uuidparse — interpret UUID encoded information (util-linux port)
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
