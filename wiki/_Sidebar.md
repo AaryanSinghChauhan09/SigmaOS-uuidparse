@@ -1,6 +1,7 @@
 ## SigmaOS-uuidparse
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-uuidparse — Development Plan
 - [uuidparse_Wiki](uuidparse_Wiki.md) — SigmaOS-uuidparse Component Wiki
 
 ## Fleet
